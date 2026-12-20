@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "coanimator",
+  "version": "0.1.0",
+  "description": "Create, edit, preview and export CoAnimator video projects with your AI agent.",
+  "author": {
+    "name": "CoAnimator",
+    "url": "https://coanimator.com"
+  },
+  "homepage": "https://coanimator.com",
+  "keywords": [
+    "animation",
+    "video",
+    "timeline",
+    "sfx",
+    "export"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CoAnimator",
+        "shortDescription": "Create editable animations and export videos in your local studio.",
+        "longDescription": "Choose or create projects, animate timelines in any aspect ratio, add sound, inspect installed skills and plugins, and export MP4 or editable CoAnimator projects. Requires a local CoAnimator app with the Studio connection.",
+        "developerName": "CoAnimator",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "websiteURL": "https://coanimator.com",
+        "defaultPrompt": [
+          "Create an animation in CoAnimator. Ask which project to use.",
+          "Make a portrait version on a new timeline in my CoAnimator project.",
+          "Add sound effects and export the selected CoAnimator timeline."
+        ],
+        "brandColor": "#9588FF",
+        "logo": "./assets/icon.png",
+        "composerIcon": "./assets/icon.png"
+      }
+    }
+  }
+}

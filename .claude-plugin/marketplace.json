@@ -1,0 +1,20 @@
+{
+  "name": "coanimator",
+  "owner": {
+    "name": "CoAnimator",
+    "url": "https://coanimator.com"
+  },
+  "metadata": {
+    "description": "CoAnimator skills for AI coding agents."
+  },
+  "plugins": [
+    {
+      "name": "coanimator",
+      "source": "./plugins/coanimator",
+      "description": "Create, edit, preview and export CoAnimator video projects with your AI agent.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "homepage": "https://coanimator.com"
+    }
+  ]
+}

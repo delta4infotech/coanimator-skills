@@ -1,0 +1,20 @@
+{
+  "name": "coanimator",
+  "interface": {
+    "displayName": "CoAnimator"
+  },
+  "plugins": [
+    {
+      "name": "coanimator",
+      "source": {
+        "source": "local",
+        "path": "./plugins/coanimator"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "name": "coanimator",
+  "version": "0.1.0",
+  "description": "Create, edit, preview and export CoAnimator video projects with your AI agent.",
+  "author": {
+    "name": "CoAnimator",
+    "url": "https://coanimator.com"
+  },
+  "homepage": "https://coanimator.com",
+  "repository": "https://github.com/delta4infotech/coanimator-skills",
+  "keywords": ["animation", "video", "timeline", "sfx", "export"]
+}
